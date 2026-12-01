@@ -6,19 +6,13 @@
 
 ---
 
-## 🧭 Prévu
-
-### 📖 Refonte de la bibliothèque Romans
-
-Revoir le parcours de gestion des livres numériques. L’import de fichiers ebooks est suspendu en attendant cette refonte.
-
----
-
-## 💡 En réflexion
-
----
-
 ## ✅ Disponible (ajouté récemment)
+
+### 📖 Bibliothèque Romans et imports
+
+Importez votre bibliothèque Calibre, vos CSV Goodreads ou Babelio et les métadonnées d’un ebook. Retrouvez les romans par auteur, suivez vos sagas et consultez vos statistiques de lecture.
+
+[Découvrir les nouveautés de la 0.53.0 →](https://github.com/Light-x02/Novarium/releases/tag/v0.53.0) · [Tutoriels en images](README.md#tutoriels-en-images)
 
 ### 📚 Listes TMDB et Trakt, historique de visionnage
 

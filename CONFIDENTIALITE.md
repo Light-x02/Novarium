@@ -4,8 +4,8 @@ NOVARIUM est une application locale. Aucun compte NOVARIUM distant n’est néce
 
 ## Connexions externes
 
-- Les recherches et imports de métadonnées transmettent les titres, identifiants ou critères nécessaires aux fournisseurs sélectionnés, dont TMDB, OMDb, Steam, IGDB/Twitch, Google Books et Open Library.
-- La traduction facultative transmet à DeepL le texte public sélectionné à traduire, pas vos avis personnels.
+- Les recherches et imports de métadonnées transmettent les titres, identifiants ou critères nécessaires aux fournisseurs sélectionnés. Les catalogues de romans sont la BnF, Google Books, Open Library et Hardcover. Le mode **Automatique** peut chercher le même ISBN dans plusieurs catalogues. La recherche d’une notice de saga peut consulter Wikidata.
+- Pour traduire un résumé, NOVARIUM envoie le texte affiché à DeepL ou à Google Cloud Translation selon le choix du profil. Les traductions de titres, biographies et critiques de fournisseurs utilisent DeepL. Vos avis personnels et vos fichiers de livres restent sur votre ordinateur.
 - L’affichage des visuels distants, comme les images d’épisodes, certaines affiches, les fonds et les médias du magasin Steam, peut contacter leurs hébergeurs. Les nouvelles affiches principales des films et séries sont conservées localement.
 - La recherche de mises à jour contacte GitHub ; elle est activée par défaut et désactivable. Le téléchargement et l’installation requièrent votre accord.
 - Une bande-annonce YouTube est chargée après clic. Les services externes appliquent leurs propres règles de confidentialité, conditions et limites.
@@ -13,6 +13,14 @@ NOVARIUM est une application locale. Aucun compte NOVARIUM distant n’est néce
 - WebView2 et Windows peuvent posséder leurs propres mécanismes de mise à jour, distincts de NOVARIUM.
 
 Les fournisseurs et hébergeurs peuvent recevoir votre adresse IP et les informations techniques de la connexion. Les données déjà sauvegardées localement restent consultables sans Internet, sauf les images uniquement distantes.
+
+## Romans, Calibre et Hardcover
+
+L’aperçu d’un ebook ou d’un CSV Goodreads ou Babelio et la synchronisation avec Calibre se font sur votre ordinateur. Les fiches, lectures et couvertures importées sont enregistrées dans le profil NOVARIUM. Les fichiers d’origine restent dans leurs dossiers. Si vous choisissez d’enrichir les fiches en ligne, seuls les critères utiles à la recherche sont transmis aux catalogues consultés.
+
+Certaines corrections confirmées dans NOVARIUM sont également écrites dans la bibliothèque Calibre liée, au moyen du moteur Calibre installé sur le PC. Cela concerne notamment le titre, les auteurs, le résumé et la numérotation des tomes.
+
+Dans **Paramètres → Importation → Romans**, **Connecter Hardcover** ouvre son site et demande l’autorisation de lire le catalogue public. Les jetons de la session sont protégés par Windows dans le profil et exclus des sauvegardes. **Déconnecter Hardcover** demande la révocation de la session, puis retire les jetons locaux. Un jeton ajouté manuellement se retire séparément depuis le même écran.
 
 ## Import de listes publiques Trakt
 

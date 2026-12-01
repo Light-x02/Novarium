@@ -22,8 +22,9 @@ ABI compatible. [Projet FFmpeg et conditions](https://ffmpeg.org/legal.html).
 - **Trakt** fournit le contenu des listes publiques importées par lien. [Mention Trakt](README.md#trakt) · [Données échangées](CONFIDENTIALITE.md#import-de-listes-publiques-trakt).
 - **Steam / Valve et éditeurs des jeux.** Métadonnées et illustrations du magasin. La connexion facultative à Steam permet de synchroniser les données prises en charge de votre bibliothèque. [Magasin Steam](https://store.steampowered.com/).
 - **IGDB / Twitch.** Recherche complémentaire de jeux avec vos identifiants d’accès. [Documentation](https://api-docs.igdb.com/).
-- **Google Books** et **Open Library** : métadonnées de livres et éditions. [Google Books](https://developers.google.com/books), [Open Library](https://openlibrary.org/developers/api).
-- **DeepL** : traduction facultative avec votre propre accès. [Conditions](https://www.deepl.com/pro-license).
+- **BnF, Google Books, Open Library et Hardcover** fournissent les notices bibliographiques. **Wikidata** peut fournir les informations d’une saga. [BnF](https://api.bnf.fr/fr/api-sru-catalogue-general) · [Google Books](https://developers.google.com/books) · [Open Library](https://openlibrary.org/developers/api) · [Hardcover](https://hardcover.app) · [Wikidata](https://www.wikidata.org/)
+- **DeepL et Google Cloud Translation** proposent la traduction facultative des résumés avec votre propre accès. [Conditions DeepL](https://www.deepl.com/pro-license) · [Documentation Google Cloud Translation](https://cloud.google.com/translate/docs)
+- **Calibre** gère la bibliothèque de livres numériques reliée à NOVARIUM. Son logo est crédité à Caleb Avery et Kamil Tatara. [Crédits de Calibre](https://calibre-ebook.com/about)
 - **JustWatch** : données de disponibilités via TMDB, datées et distinctes des collections personnelles.
 
 Les droits et restrictions d’utilisation des métadonnées et images restent applicables. Les téléchargements de NOVARIUM ne contiennent aucune bibliothèque personnelle. Les ressources graphiques de marque sont distinctes.

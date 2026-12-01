@@ -8,7 +8,7 @@ NOVARIUM est une application Windows gratuite et propriétaire. Organisez vos œ
 
 ![L’accueil de NOVARIUM avec Squadron 42 à la une, les collections épinglées et les favoris](assets/novarium-home.png)
 
-**Version stable [0.52.0](https://github.com/Light-x02/Novarium/releases/tag/v0.52.0)** · **Windows 11 x64 testé** · [Prérequis et compatibilité](INSTALLATION.md#configuration-windows)
+**Version stable [0.53.0](https://github.com/Light-x02/Novarium/releases/tag/v0.53.0)** · **Windows 11 x64 testé** · [Prérequis et compatibilité](INSTALLATION.md#configuration-windows)
 
 ## Pour commencer
 
@@ -21,9 +21,48 @@ Vous utilisez déjà NOVARIUM ? Ouvrez **Paramètres → Mises à jour** pour re
 ## Tutoriels en images
 
 <details>
-<summary><strong>Afficher les neuf tutoriels</strong></summary>
+<summary><strong>Afficher les tutoriels</strong></summary>
 
-Cliquez sur un titre pour ouvrir ou refermer le tutoriel. Les captures montrent la bibliothèque Expérimental utilisée pour tester NOVARIUM.
+Cliquez sur un titre pour ouvrir ou refermer le tutoriel. Les captures illustrent des bibliothèques de démonstration.
+
+### Romans
+
+<details>
+<summary><strong>Importer et synchroniser sa bibliothèque Calibre</strong></summary>
+
+1. Dans **Romans → Mes romans**, cliquez sur **Synchroniser Calibre**, à gauche de **Recherche et tri**.
+2. Au premier usage, sélectionnez le dossier Calibre qui contient `metadata.db`. Novarium importe les fiches, les couvertures, les séries et les étiquettes. Les romans sont marqués comme possédés. Les ebooks restent dans Calibre.
+3. Aux prochaines synchronisations, consultez le bilan des fiches créées ou actualisées. Dans **Recherche et tri**, utilisez **Étiquette** ou **Sans couverture uniquement** pour affiner la bibliothèque.
+
+![Les commandes Synchroniser Calibre, Étiquette et Sans couverture dans Mes romans](assets/tutoriels/romans-bibliotheque.webp)
+
+![Le bilan de synchronisation d’une bibliothèque Calibre de démonstration](assets/tutoriels/romans-calibre.webp)
+
+</details>
+
+<details>
+<summary><strong>Importer une bibliothèque Goodreads ou Babelio</strong></summary>
+
+1. Dans **Romans → Importer**, ouvrez **Goodreads et Babelio → Importer un CSV** et sélectionnez votre export.
+2. Vérifiez l’aperçu. Choisissez **CSV uniquement** pour importer hors ligne, ou sélectionnez **Automatique**, la **BnF**, **Google Books**, **Open Library** ou **Hardcover** pour compléter les fiches.
+3. Cliquez sur **Importer les romans**. Vous pouvez traiter automatiquement les correspondances fiables et vérifier les autres. Retrouvez un lot interrompu dans **Romans → Importer**.
+
+![L’aperçu CSV Babelio avec la source et le traitement des notices](assets/tutoriels/romans-csv.webp)
+
+</details>
+
+<details>
+<summary><strong>Compléter une fiche et suivre sa lecture</strong></summary>
+
+1. Depuis **Romans → Importer → Importer un ebook**, vérifiez les informations extraites avant de créer ou de compléter une fiche. Le fichier reste à son emplacement.
+2. Dans **Présentation**, cliquez sur **Importer des métadonnées**. Vérifiez la notice puis choisissez le titre et la couverture à conserver. Pour plusieurs fiches, sélectionnez-les dans **Mes romans** et utilisez **Importer les métadonnées** dans la barre de sélection.
+3. Dans **Mes lectures**, renseignez la page actuelle ou le pourcentage, puis cliquez sur **Enregistrer la lecture**. Le bilan annuel est disponible dans **Statistiques → Romans**.
+
+![Le choix du titre et de la couverture avant de confirmer l’actualisation](assets/tutoriels/romans-metadonnees.webp)
+
+![L’onglet Mes lectures avec la pagination du roman et la progression enregistrée](assets/tutoriels/romans-lecture.webp)
+
+</details>
 
 ### Films, séries et collections
 
@@ -143,11 +182,21 @@ Les collections **Favoris Steam** et **Liste de souhaits Steam** suivent vos cho
 | **Films** | Affiches, synopsis, distribution, notes, favoris, suivi, fichiers vidéo locaux et offres de streaming. |
 | **Séries** | Saisons et épisodes, progression, distribution, notes et suivi des nouvelles saisons. |
 | **Jeux vidéo** | Jeux et DLC, métadonnées Steam, synchronisation facultative, installations, captures, succès, statuts de jeu et statistiques. |
-| **Romans** | Livres papier et numériques, éditions, sagas, tomes et progression. L’import de fichiers ebooks est suspendu pendant la préparation de la refonte. |
+| **Romans** | Fiches de livres papier et numériques, couvertures, auteurs, sagas, possession et suivi de lecture. Imports Calibre, Goodreads, Babelio et métadonnées d’ebooks. |
 
 Chaque profil dispose de son propre dossier de données et conserve ses collections, favoris et préférences. Les sauvegardes restent séparées et peuvent être restaurées depuis l’écran des profils. Une fois enregistrée, la bibliothèque est consultable hors ligne. La recherche de métadonnées, les visuels distants, les mises à jour et les synchronisations utilisent Internet. [Confidentialité](CONFIDENTIALITE.md) · [Conditions d’utilisation](MENTIONS_LEGALES.md)
 
-## Nouveautés de la 0.52.0
+## Nouveautés de la 0.53.0
+
+- **Calibre et ebooks.** Importez les fiches et les couvertures d’une bibliothèque Calibre, avec ses sagas, ses genres personnalisés et ses étiquettes. Créez ou complétez aussi une fiche à partir d’un ebook.
+- **Goodreads, Babelio et métadonnées.** Importez un CSV, choisissez vos sources et reprenez les lots interrompus. Le mode **Automatique** complète les champs manquants et permet de vérifier les correspondances incertaines.
+- **Auteurs, sagas et lectures.** Retrouvez les romans d’un auteur, repérez le prochain tome à lire, filtrez les livres possédés ou sans couverture et suivez votre objectif annuel.
+- **Traduction et quotas.** Choisissez **DeepL** ou **Google Traduction** pour les résumés. Dans **Quotas des API**, consultez l’utilisation de vos services et réglez vos limites.
+
+[Notes complètes de la 0.53.0](https://github.com/Light-x02/Novarium/releases/tag/v0.53.0)
+
+<details>
+<summary><strong>Nouveautés de la 0.52.0</strong></summary>
 
 - **Importer une liste de films et séries.** Dans **Paramètres → Importation → Films et séries**, collez le lien d’une liste publique TMDB ou Trakt. Choisissez le nom de la collection et la source des fiches (TMDB ou IMDb via OMDb). Le tri **Ordre personnel** retrouve l’ordre de la liste. L’import IMDb reste disponible à partir d’un fichier CSV.
 - **Retrouver ses visionnages Trakt.** Ouvrez votre export ZIP et choisissez les collections, la liste à voir, les favoris, les notes ou l’historique. Un film vu avant son ajout à la bibliothèque retrouve son suivi. Réimporter le ZIP ajoute les nouveaux visionnages sans compter les précédents deux fois.
@@ -156,9 +205,11 @@ Chaque profil dispose de son propre dossier de données et conserve ses collecti
 
 [Notes complètes de la 0.52.0](https://github.com/Light-x02/Novarium/releases/tag/v0.52.0)
 
+</details>
+
 ## Sources et crédits
 
-**Films et séries** via TMDB et IMDb via OMDb. **Jeux** via Steam, avec IGDB en recherche complémentaire. **Livres** via Google Books et Open Library. **Traduction facultative** via DeepL. Les disponibilités en France reposent sur TMDB/JustWatch. Certains fournisseurs nécessitent vos propres identifiants API.
+**Films et séries** via TMDB et IMDb via OMDb. **Jeux** via Steam, avec IGDB en recherche complémentaire. **Romans** via la BnF, Google Books, Open Library et Hardcover, avec un mode automatique. **Traduction facultative des résumés** via DeepL ou Google Traduction. Les disponibilités en France reposent sur TMDB/JustWatch. Certains fournisseurs nécessitent vos propres identifiants API.
 
 NOVARIUM utilise l’API TMDB et bénéficie des données et illustrations de fournisseurs tiers. Les marques et visuels appartiennent à leurs titulaires. La [page des crédits et composants tiers](TIERS.md) détaille leurs conditions et licences.
 
