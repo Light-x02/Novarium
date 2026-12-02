@@ -1,4 +1,4 @@
-# Installer NOVARIUM 0.53.0
+# Installer NOVARIUM 0.54.0
 
 ## Configuration Windows
 
@@ -16,7 +16,7 @@ Ces composants sont pris en charge sous Windows 10 et Windows 11 selon la [docum
 
 ## Télécharger et extraire
 
-Télécharger **[NOVARIUM-v0.53.0.zip](https://github.com/Light-x02/Novarium/releases/download/v0.53.0/NOVARIUM-v0.53.0.zip)** depuis la publication officielle. Le ZIP contient tout ce qui est nécessaire à l’installation de NOVARIUM. L’empreinte SHA-256 figure en bas de ce guide.
+Télécharger **[NOVARIUM-v0.54.0.zip](https://github.com/Light-x02/Novarium/releases/download/v0.54.0/NOVARIUM-v0.54.0.zip)** depuis la publication officielle. Le ZIP contient tout ce qui est nécessaire à l’installation de NOVARIUM. L’empreinte SHA-256 figure en bas de ce guide.
 
 Extraire complètement l’archive. Dans le dossier `NOVARIUM`, conserver ensemble `NOVARIUM.exe`, `_internal` et toutes les ressources fournies. Le programme utilise une distribution en dossier, pas un EXE isolé.
 
@@ -67,7 +67,7 @@ Un export préparé reste accessible dans **Importer / exporter** après un chan
 
 ## Versions et compatibilité des données
 
-La mise à jour de la **0.52.0 vers la 0.53.0** a été testée avec les deux exécutables sous Windows 11 et un profil fictif. Après redémarrage, le profil a conservé sa collection, ses favoris, sa note, son statut, son thème et sa sauvegarde vérifiée. Le résumé des nouveautés s’est affiché. Les transitions de la 0.51.1 vers la 0.52.0, de la 0.51.0 vers la 0.51.1 et de la 0.49.0 vers la 0.50.0 ont aussi été vérifiées. Conservez vos sauvegardes avant toute mise à jour.
+La mise à jour de la **0.53.1 vers la 0.54.0** a été testée avec les deux exécutables sous Windows 11 et un profil fictif. Après redémarrage, le profil a conservé sa collection, ses favoris, sa note, son statut, son thème et sa sauvegarde vérifiée. Le résumé des nouveautés s’est affiché. Les transitions de la 0.52.0 vers la 0.53.0, de la 0.51.1 vers la 0.52.0, de la 0.51.0 vers la 0.51.1 et de la 0.49.0 vers la 0.50.0 ont aussi été vérifiées. Conservez vos sauvegardes avant toute mise à jour.
 
 Les anciennes éditions de développement, antérieures au socle public 0.46.0, utilisent un autre format. Elles ne doivent pas ouvrir une bibliothèque récente et leurs anciens profils ne sont pas convertis. Si un nouveau départ est proposé pour ces éditions, les anciens fichiers sont conservés séparément.
 
@@ -75,10 +75,10 @@ L’analyse de la qualité vidéo est intégrée : aucun outil supplémentaire n
 
 ## Vérifier le téléchargement
 
-SHA-256 de **`NOVARIUM-v0.53.0.zip`**
+SHA-256 de **`NOVARIUM-v0.54.0.zip`**
 
 ```text
-2c7521dbb7f33724095061b0d8a2fdd94744e80de540e18d09017c6a68d2fbb3
+0e373e8b06fd9115b3bed17392fa11c39e8c9120e9b55404955412d384de2cfc
 ```
 
-Le fichier [`.sig.json`](https://github.com/Light-x02/Novarium/releases/download/v0.53.0/NOVARIUM-v0.53.0.zip.sig.json) contient la signature de cette archive. Lors d’une mise à jour depuis la 0.50.0 ou une version ultérieure, l’application le télécharge et le vérifie automatiquement. Pour installer le programme manuellement, le ZIP suffit. Le fichier de signature est disponible si vous souhaitez vérifier vous-même l’archive avec une copie de confiance de la clé publique.
+Le fichier [`.sig.json`](https://github.com/Light-x02/Novarium/releases/download/v0.54.0/NOVARIUM-v0.54.0.zip.sig.json) contient la signature de cette archive. Lors d’une mise à jour depuis la 0.50.0 ou une version ultérieure, l’application le télécharge et le vérifie automatiquement. Pour installer le programme manuellement, le ZIP suffit. Le fichier de signature est disponible si vous souhaitez vérifier vous-même l’archive avec une copie de confiance de la clé publique.

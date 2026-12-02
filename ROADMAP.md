@@ -12,7 +12,9 @@
 
 Importez votre bibliothèque Calibre, vos CSV Goodreads ou Babelio et les métadonnées d’un ebook. Retrouvez les romans par auteur, suivez vos sagas et consultez vos statistiques de lecture.
 
-[Découvrir les nouveautés de la 0.53.0 →](https://github.com/Light-x02/Novarium/releases/tag/v0.53.0) · [Tutoriels en images](README.md#tutoriels-en-images)
+Depuis la 0.54.0, vous pouvez accepter les notices uniques en groupe, comparer les titres avant de les renommer et ajouter les tomes manquants d’une saga comme non possédés. Les romans sans notice restent accessibles après un import hors ligne ou la suppression d’un brouillon.
+
+[Découvrir les nouveautés de la 0.54.0 →](https://github.com/Light-x02/Novarium/releases/tag/v0.54.0) · [Tutoriels en images](README.md#tutoriels-en-images)
 
 ### 📚 Listes TMDB et Trakt, historique de visionnage
 

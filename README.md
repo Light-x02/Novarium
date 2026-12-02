@@ -8,7 +8,7 @@ NOVARIUM est une application Windows gratuite et propriétaire. Organisez vos œ
 
 ![L’accueil de NOVARIUM avec Squadron 42 à la une, les collections épinglées et les favoris](assets/novarium-home.png)
 
-**Version stable [0.53.0](https://github.com/Light-x02/Novarium/releases/tag/v0.53.0)** · **Windows 11 x64 testé** · [Prérequis et compatibilité](INSTALLATION.md#configuration-windows)
+**Version stable [0.54.0](https://github.com/Light-x02/Novarium/releases/tag/v0.54.0)** · **Windows 11 x64 testé** · [Prérequis et compatibilité](INSTALLATION.md#configuration-windows)
 
 ## Pour commencer
 
@@ -32,11 +32,14 @@ Cliquez sur un titre pour ouvrir ou refermer le tutoriel. Les captures illustren
 
 1. Dans **Romans → Mes romans**, cliquez sur **Synchroniser Calibre**, à gauche de **Recherche et tri**.
 2. Au premier usage, sélectionnez le dossier Calibre qui contient `metadata.db`. Novarium importe les fiches, les couvertures, les séries et les étiquettes. Les romans sont marqués comme possédés. Les ebooks restent dans Calibre.
-3. Aux prochaines synchronisations, consultez le bilan des fiches créées ou actualisées. Dans **Recherche et tri**, utilisez **Étiquette** ou **Sans couverture uniquement** pour affiner la bibliothèque.
+3. Dans le bilan, cliquez sur **Compléter les métadonnées** pour rechercher les notices des fiches créées ou modifiées. Vous pouvez aussi le faire plus tard depuis **Romans → Importer → Enrichir les romans sans notice**. Ce bouton retrouve les livres à compléter même si vous avez retiré leur brouillon.
+4. Pour une fiche liée, l’ISBN que vous ajoutez ou confirmez dans Novarium est également enregistré dans Calibre. Pour retirer ces fiches de Novarium, ouvrez **Paramètres → Importation → Romans → Retirer les fiches Calibre…**. Les ebooks et le catalogue Calibre restent sur le disque.
+
+Dans **Recherche et tri**, utilisez **Étiquette** ou **Sans couverture uniquement** pour retrouver les fiches à compléter.
 
 ![Les commandes Synchroniser Calibre, Étiquette et Sans couverture dans Mes romans](assets/tutoriels/romans-bibliotheque.webp)
 
-![Le bilan de synchronisation d’une bibliothèque Calibre de démonstration](assets/tutoriels/romans-calibre.webp)
+![Le bilan Calibre propose de compléter les métadonnées des deux fiches créées ou modifiées](assets/tutoriels/romans-calibre.webp)
 
 </details>
 
@@ -45,9 +48,38 @@ Cliquez sur un titre pour ouvrir ou refermer le tutoriel. Les captures illustren
 
 1. Dans **Romans → Importer**, ouvrez **Goodreads et Babelio → Importer un CSV** et sélectionnez votre export.
 2. Vérifiez l’aperçu. Choisissez **CSV uniquement** pour importer hors ligne, ou sélectionnez **Automatique**, la **BnF**, **Google Books**, **Open Library** ou **Hardcover** pour compléter les fiches.
-3. Cliquez sur **Importer les romans**. Vous pouvez traiter automatiquement les correspondances fiables et vérifier les autres. Retrouvez un lot interrompu dans **Romans → Importer**.
+3. Avec une source en ligne, réglez **Traitement des notices** sur **Automatique** pour traiter d’abord les correspondances fiables, ou sur **Vérifier avant d’appliquer** pour garder la main sur chaque choix. Cliquez sur **Importer les romans**.
+4. Pendant le traitement, **Retour** ou la croix réduit la fenêtre. Cliquez sur la barre en bas à droite pour retrouver le lot. Après avoir quitté Novarium, ouvrez **Romans → Importer → Imports de métadonnées à reprendre** dans le même profil.
 
 ![L’aperçu CSV Babelio avec la source et le traitement des notices](assets/tutoriels/romans-csv.webp)
+
+</details>
+
+<details>
+<summary><strong>Choisir les bonnes notices dans un import groupé</strong></summary>
+
+1. En mode manuel, choisissez la source et le réglage de couverture, puis cliquez sur **Rechercher les correspondances**. Un préfixe comme « 102 - » peut être écarté de la recherche. Le titre de votre fiche reste le vôtre.
+2. Ouvrez **Éditions à confirmer**. Si le titre et l’auteur concordent mais que l’ISBN manque, la fiche explique pourquoi l’édition demande votre accord. **Accepter les notices uniques** sélectionne en une fois les romans pour lesquels une seule édition a été trouvée après vérification des pages suivantes.
+
+![Une édition à confirmer, son ISBN et le bouton Accepter les notices uniques](assets/tutoriels/romans-notice-unique.webp)
+
+3. Dans **À vérifier**, comparez les éditions par couverture, éditeur ou pagination. Pour le roman sélectionné, cliquez sur **Choisir cette notice**, corrigez le titre ou l’ISBN à rechercher, ou utilisez **Conserver la fiche actuelle** pour passer au suivant. Pour appliquer les notices sélectionnées, cliquez sur **Importer la sélection**.
+
+![Deux éditions du même roman côte à côte dans l’onglet À vérifier](assets/tutoriels/romans-notices-a-verifier.webp)
+
+</details>
+
+<details>
+<summary><strong>Renommer des romans et compléter une saga</strong></summary>
+
+1. Dans **Titres proposés**, comparez le titre actuel à gauche au titre de la notice à droite. Cliquez sur **Renommer** pour une ligne, ou cochez plusieurs livres puis **Renommer la sélection**. Le nouveau titre est aussi reporté dans Calibre pour les fiches liées.
+
+![Les titres actuels et proposés, avec les commandes de renommage individuel et groupé](assets/tutoriels/romans-titres-proposes.webp)
+
+2. Quand des tomes sont identifiés, ouvrez **Sagas** et dépliez le nom de la saga. Vérifiez les titres et les numéros, puis choisissez **Créer la saga** ou **Rattacher à la saga existante**.
+3. Après le rattachement, **Importer les tomes manquants comme non possédés** ouvre la sélection des autres livres. Utilisez **Sélectionner les tomes manquants** pour inclure les pages suivantes, décochez les exceptions et cliquez sur **Importer la sélection**. Leurs fiches sont marquées **non possédées**.
+
+![Deux tomes identifiés dans l’onglet Sagas avant de valider la création de la saga](assets/tutoriels/romans-sagas-lot.webp)
 
 </details>
 
@@ -186,7 +218,19 @@ Les collections **Favoris Steam** et **Liste de souhaits Steam** suivent vos cho
 
 Chaque profil dispose de son propre dossier de données et conserve ses collections, favoris et préférences. Les sauvegardes restent séparées et peuvent être restaurées depuis l’écran des profils. Une fois enregistrée, la bibliothèque est consultable hors ligne. La recherche de métadonnées, les visuels distants, les mises à jour et les synchronisations utilisent Internet. [Confidentialité](CONFIDENTIALITE.md) · [Conditions d’utilisation](MENTIONS_LEGALES.md)
 
-## Nouveautés de la 0.53.0
+## Nouveautés de la 0.54.0
+
+- **Moins de romans à vérifier un par un.** L’import reconnaît mieux les titres numérotés et leurs auteurs. Acceptez les notices uniques en lot, comparez les éditions ambiguës et renommez les titres individuellement ou en groupe.
+- **Un import que vous pouvez retrouver.** Continuez à utiliser Novarium pendant la recherche. Si vous avez supprimé le brouillon ou importé votre CSV hors ligne, retrouvez les fiches à compléter avec **Enrichir les romans sans notice**. Si Hardcover demande de patienter, les recherches différées reprennent automatiquement dès que le service répond.
+- **Des sagas plus faciles à compléter.** Regroupez les tomes reconnus et choisissez les volumes manquants à ajouter comme non possédés.
+- **Des fiches liées à Calibre.** L’ISBN confirmé dans Novarium est reporté dans Calibre. Vous pouvez aussi retirer les fiches de Novarium tout en conservant votre bibliothèque Calibre.
+
+[Notes complètes de la 0.54.0](https://github.com/Light-x02/Novarium/releases/tag/v0.54.0) · [Correctif de la recherche groupée en 0.53.1](https://github.com/Light-x02/Novarium/releases/tag/v0.53.1)
+
+<a id="nouveautés-de-la-0530"></a>
+
+<details>
+<summary><strong>Nouveautés de la 0.53.0</strong></summary>
 
 - **Calibre et ebooks.** Importez les fiches et les couvertures d’une bibliothèque Calibre, avec ses sagas, ses genres personnalisés et ses étiquettes. Créez ou complétez aussi une fiche à partir d’un ebook.
 - **Goodreads, Babelio et métadonnées.** Importez un CSV, choisissez vos sources et reprenez les lots interrompus. Le mode **Automatique** complète les champs manquants et permet de vérifier les correspondances incertaines.
@@ -194,6 +238,8 @@ Chaque profil dispose de son propre dossier de données et conserve ses collecti
 - **Traduction et quotas.** Choisissez **DeepL** ou **Google Traduction** pour les résumés. Dans **Quotas des API**, consultez l’utilisation de vos services et réglez vos limites.
 
 [Notes complètes de la 0.53.0](https://github.com/Light-x02/Novarium/releases/tag/v0.53.0)
+
+</details>
 
 <details>
 <summary><strong>Nouveautés de la 0.52.0</strong></summary>

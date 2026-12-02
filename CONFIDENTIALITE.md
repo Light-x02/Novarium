@@ -18,7 +18,7 @@ Les fournisseurs et hébergeurs peuvent recevoir votre adresse IP et les informa
 
 L’aperçu d’un ebook ou d’un CSV Goodreads ou Babelio et la synchronisation avec Calibre se font sur votre ordinateur. Les fiches, lectures et couvertures importées sont enregistrées dans le profil NOVARIUM. Les fichiers d’origine restent dans leurs dossiers. Si vous choisissez d’enrichir les fiches en ligne, seuls les critères utiles à la recherche sont transmis aux catalogues consultés.
 
-Certaines corrections confirmées dans NOVARIUM sont également écrites dans la bibliothèque Calibre liée, au moyen du moteur Calibre installé sur le PC. Cela concerne notamment le titre, les auteurs, le résumé et la numérotation des tomes.
+Certaines corrections confirmées dans NOVARIUM sont également écrites dans la bibliothèque Calibre liée, au moyen du moteur Calibre installé sur le PC. Cela concerne notamment le titre, les auteurs, le résumé, l’ISBN, la saga et la numérotation des tomes. Un renommage groupé peut ainsi modifier plusieurs titres dans Calibre. Retirer les fiches Calibre depuis les paramètres de NOVARIUM conserve le catalogue et les ebooks dans Calibre.
 
 Dans **Paramètres → Importation → Romans**, **Connecter Hardcover** ouvre son site et demande l’autorisation de lire le catalogue public. Les jetons de la session sont protégés par Windows dans le profil et exclus des sauvegardes. **Déconnecter Hardcover** demande la révocation de la session, puis retire les jetons locaux. Un jeton ajouté manuellement se retire séparément depuis le même écran.
 
